@@ -1,0 +1,195 @@
+{
+    "DocumentId": "document ID",
+    "Attributes": {
+        "title": "Fair Credit Reporting Act",
+        "author": "Federal Trade Commission (FTC)",
+        "subject": "",
+        "keywords": "FCRA",
+        "creator": "Adobe InDesign 18.1 (Windows)",
+        "producer": "Adobe PDF Library 17.0",
+        "creation_date": "D:20230504121545-04'00'",
+        "mod_date": "D:20230504143201-04'00'",
+        "number_of_pages": 117,
+        "toc": [
+        [
+            1,
+            "FCRA-Cover-508.pdf",
+            1
+        ],
+        [
+            1,
+            "545A-FCRA-Text_04-2023-508.pdf",
+            2
+        ],
+        [
+            2,
+            "§ 601.    Short title",
+            4
+        ],
+        [
+            2,
+            "§ 602.    Congressional findings and statement of purpose [15 U.S.C. § 1681]",
+            4
+        ],
+        [
+            2,
+            "§ 603.    Definitions; rules of construction [15 U.S.C. § 1681a]",
+            4
+        ],
+        [
+            2,
+            "§ 604.    Permissible purposes of consumer reports [15 U.S.C. § 1681b]",
+            13
+        ],
+        [
+            2,
+            "§ 605.    Requirements relating to information contained in consumer reports [15 U.S.C. § 1681c]",
+            24
+        ],
+        [
+            2,
+            "§ 605A.    Identity theft prevention; fraud alerts and active duty alerts [15 U.S.C. § 1681c-1]",
+            29
+        ],
+        [
+            2,
+            "§ 605B.    Block of information resulting from identity theft [15 U.S.C. § 1681c-2]",
+            42
+        ],
+        [
+            2,
+            "§ 605C.    Adverse information in cases of trafficking\n[15 U.S.C. § 1681c-3]",
+            44
+        ],
+        [
+            2,
+            "§ 606.    Disclosure of investigative consumer reports [15 U.S.C. § 1681d]",
+            45
+        ],
+        [
+            2,
+            "§ 607.    Compliance procedures [15 U.S.C. § 1681e]",
+            46
+        ],
+        [
+            2,
+            "§ 608.    Disclosures to governmental agencies [15 U.S.C. § 1681f]",
+            48
+        ],
+        [
+            2,
+            "§ 609.    Disclosures to consumers [15 U.S.C. § 1681g]",
+            49
+        ],
+        [
+            2,
+            "§ 610.    Conditions and form of disclosure to consumers [15 U.S.C. § 1681h]",
+            60
+        ],
+        [
+            2,
+            "§ 611.    Procedure in case of disputed accuracy [15 U.S.C. § 1681i]",
+            61
+        ],
+        [
+            2,
+            "§ 612.    Charges for certain disclosures [15 U.S.C. § 1681j]",
+            69
+        ],
+        [
+            2,
+            "§ 613.    Public record information for employment purposes [15 U.S.C. § 1681k] ",
+            72
+        ],
+        [
+            2,
+            "§ 614.    Restrictions on investigative consumer reports [15 U.S.C. § 1681l]",
+            73
+        ],
+        [
+            2,
+            "§ 615.    Requirements on users of consumer reports [15 U.S.C. § 1681m]  ",
+            73
+        ],
+        [
+            2,
+            "§ 616.    Civil liability for willful noncompliance [15 U.S.C. § 1681n]",
+            82
+        ],
+        [
+            2,
+            "§ 617.    Civil liability for negligent noncompliance [15 U.S.C. § 1681o]",
+            83
+        ],
+        [
+            2,
+            "§ 618.    Jurisdiction of courts; limitation of actions [15 U.S.C. § 1681p]",
+            83
+        ],
+        [
+            2,
+            "§ 619.    Obtaining information under false pretenses [15 U.S.C. § 1681q]",
+            83
+        ],
+        [
+            2,
+            "§ 620.    Unauthorized disclosures by officers or employees [15 U.S.C. § 1681r] ",
+            83
+        ],
+        [
+            2,
+            "§ 621.    Administrative enforcement [15 U.S.C. § 1681s]",
+            84
+        ],
+        [
+            2,
+            "§ 622.    Information on overdue child support obligations [15 U.S.C. § 1681s-1] ",
+            90
+        ],
+        [
+            2,
+            "§ 623.    Responsibilities of furnishers of information to consumer reporting agencies [15 U.S.C. § 1681s-2]",
+            90
+        ],
+        [
+            2,
+            "§ 624.    Affiliate sharing [15 U.S.C. § 1681s-3]",
+            101
+        ],
+        [
+            2,
+            "§ 625.    Relation to State laws [15 U.S.C. § 1681t]",
+            104
+        ],
+        [
+            2,
+            "§ 626.    Disclosures to FBI for counterintelligence purposes [15 U.S.C. § 1681u] ",
+            107
+        ],
+        [
+            2,
+            "§ 627.    Disclosures to governmental agencies for counterterrorism purposes [15 U.S.C. § 1681v]",
+            112
+        ],
+        [
+            2,
+            "§ 628.    Disposal of records [15 U.S.C. § 1681w] ",
+            114
+        ],
+        [
+            2,
+            "Legislative History",
+            116
+        ]
+    ]
+    },
+    "AccessControlList": [
+         {
+             "Name": "user name",
+             "Type": "GROUP | USER",
+             "Access": "ALLOW"
+         }
+    ],
+    "Title": "Fair Credit Reporting Act",
+    "ContentType": "PDF"
+}

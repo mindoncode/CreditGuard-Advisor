@@ -1,0 +1,2282 @@
+{
+  "public_information": {
+    "public_information": "No data"
+  },
+  "inquiries": [
+    {
+      "creditor_name": "SUNTRUPFRD",
+      "type_of_business": "Auto Dealers, Used",
+      "date_of_inquiry": "04/15/2024",
+      "credit_bureau": "TransUnion"
+    },
+    {
+      "creditor_name": "PENTAGON",
+      "type_of_business": "-",
+      "date_of_inquiry": "03/19/2024",
+      "credit_bureau": "Equifax"
+    },
+    {
+      "creditor_name": "USAA FEDERAL SAVINGS B",
+      "type_of_business": "Installment Loans",
+      "date_of_inquiry": "03/14/2024",
+      "credit_bureau": "Experian"
+    },
+    {
+      "creditor_name": "USAA SAVINGS BANK",
+      "type_of_business": "Bank Credit Cards",
+      "date_of_inquiry": "03/14/2024",
+      "credit_bureau": "Experian"
+    },
+    {
+      "creditor_name": "CREDIT ONE BANK NA",
+      "type_of_business": "Bank Credit Cards",
+      "date_of_inquiry": "03/11/2024",
+      "credit_bureau": "Experian"
+    },
+    {
+      "creditor_name": "CREDIT ONE BANK NA",
+      "type_of_business": "Bank Credit Cards",
+      "date_of_inquiry": "11/08/2023",
+      "credit_bureau": "Experian"
+    },
+    {
+      "creditor_name": "SUNCOAST CREDIT UNION",
+      "type_of_business": "Credit Unions",
+      "date_of_inquiry": "07/27/2023",
+      "credit_bureau": "Experian"
+    },
+    {
+      "creditor_name": "SECU",
+      "type_of_business": "-",
+      "date_of_inquiry": "07/06/2023",
+      "credit_bureau": "Equifax"
+    },
+    {
+      "creditor_name": "SECU",
+      "type_of_business": "-",
+      "date_of_inquiry": "02/23/2023",
+      "credit_bureau": "Equifax"
+    },
+    {
+      "creditor_name": "CBNA/BBY",
+      "type_of_business": "-",
+      "date_of_inquiry": "02/20/2023",
+      "credit_bureau": "Equifax"
+    },
+    {
+      "creditor_name": "ITHINK FINANCIAL CREDI",
+      "type_of_business": "Credit Unions",
+      "date_of_inquiry": "02/14/2023",
+      "credit_bureau": "Experian"
+    },
+    {
+      "creditor_name": "HYUNDAI CAPITAL AMERIC",
+      "type_of_business": "Auto Financing",
+      "date_of_inquiry": "01/17/2023",
+      "credit_bureau": "Experian"
+    },
+    {
+      "creditor_name": "HYUNDAI CAPITAL AMERIC",
+      "type_of_business": "Auto Financing",
+      "date_of_inquiry": "01/17/2023",
+      "credit_bureau": "Experian"
+    },
+    {
+      "creditor_name": "CITI CARDS CBNA",
+      "type_of_business": "Bank Credit Cards",
+      "date_of_inquiry": "11/30/2022",
+      "credit_bureau": "Experian"
+    },
+    {
+      "creditor_name": "SUNCOAST CREDIT UNION",
+      "type_of_business": "Credit Unions",
+      "date_of_inquiry": "10/31/2022",
+      "credit_bureau": "Experian"
+    },
+    {
+      "creditor_name": "HYUNDAI CAPITAL AMERIC",
+      "type_of_business": "Auto Financing",
+      "date_of_inquiry": "05/25/2022",
+      "credit_bureau": "Experian"
+    },
+    {
+      "creditor_name": "HYUNDAI CAPITAL AMERIC",
+      "type_of_business": "Auto Financing",
+      "date_of_inquiry": "05/24/2022",
+      "credit_bureau": "Experian"
+    },
+    {
+      "creditor_name": "ITHINK FINANCIAL CREDI",
+      "type_of_business": "Credit Unions",
+      "date_of_inquiry": "05/23/2022",
+      "credit_bureau": "Experian"
+    }
+  ],
+  "summary": {
+    "TransUnion": {
+      "total_accounts": "27",
+      "open_accounts": "16",
+      "closed_accounts": "11",
+      "delinquent": "0",
+      "derogatory": "0",
+      "collection": "0",
+      "balances": "$128,697.00",
+      "payments": "$2,899.00",
+      "public_records": "0",
+      "inquiries(2_years)": "1"
+    },
+    "Experian": {
+      "total_accounts": "28",
+      "open_accounts": "15",
+      "closed_accounts": "13",
+      "delinquent": "0",
+      "derogatory": "4",
+      "collection": "0",
+      "balances": "$135,376.00",
+      "payments": "$3,002.00",
+      "public_records": "0",
+      "inquiries(2_years)": "13"
+    },
+    "Equifax": {
+      "total_accounts": "29",
+      "open_accounts": "13",
+      "closed_accounts": "16",
+      "delinquent": "0",
+      "derogatory": "4",
+      "collection": "0",
+      "balances": "$129,303.00",
+      "payments": "$2,855.00",
+      "public_records": "0",
+      "inquiries(2_years)": "4"
+    }
+  },
+  "credit_score": {
+    "credit_score": {
+      "TransUnion": {
+        "credit_score": "619",
+        "lender_rank": "Fair",
+        "score_scale": "300-850"
+      },
+      "Experian": {
+        "credit_score": "584",
+        "lender_rank": "Unfavorable",
+        "score_scale": "300-850"
+      },
+      "Equifax": {
+        "credit_score": "584",
+        "lender_rank": "Unfavorable",
+        "score_scale": "300-850"
+      },
+      "original_account_name": "Credit Score"
+    },
+    "risk_factors": {
+      "TransUnion": "Total of all balances on bankcard or revolving accounts is too high [-] [+] Bankcard accounts include credit cards and charge cards from a bank and are frequently revolving accounts. Revolving accounts allow you to carry a balance and your monthly payment will vary, based on the amount of your balance. The total combined amount you owe on all of your bankcards and revolving accounts is high, a sign of increased risk. People who carry balances on multiple bankcards or other revolving accounts have reduced available credit to use if needed, creating a greater chance of becoming overextended. Bankcard accounts include credit cards and charge cards from a bank and are frequently revolving accounts. Revolving accounts allow you to carry a balance and your monthly payment will vary, based on the amount of your balance. The total combined amount you owe on all of your bankcards and revolving accounts is high, a sign of increased risk. People who carry balances on multiple bankcards or other revolving accounts have reduced available credit to use if needed, creating a greater chance of becoming overextended. The balances on your accounts are too high compared to loan amounts [-] [+] The balances on your accounts are high compared to the original loan amounts, lowering your score. The balances on your accounts are high compared to the original loan amounts, lowering your score. The date that you opened your oldest account is too recent [-] [+] Your oldest account is still too recent. A credit file containing older accounts will have a positive impact on your credit score because it demonstrates that you are experienced managing credit. Your oldest account is still too recent. A credit file containing older accounts will have a positive impact on your credit score because it demonstrates that you are experienced managing credit. Balances on bankcard or revolving accounts too high compared to credit limits [-] [+] Bankcard accounts include credit cards and charge cards from a bank and are frequently revolving accounts. Revolving accounts allow you to carry a balance and your monthly payment will vary, based on the amount of your balance. You have bankcard or revolving accounts in your credit file with balances that are high compared to the credit limit on the account, which is a proven indicator of increased risk. Bankcard accounts include credit cards and charge cards from a bank and are frequently revolving accounts. Revolving accounts allow you to carry a balance and your monthly payment will vary, based on the amount of your balance. You have bankcard or revolving accounts in your credit file with balances that are high compared to the credit limit on the account, which is a proven indicator of increased risk.",
+      "Experian": ". [-] [+] Total of all balances on bankcard or revolving accounts is too high Total of all balances on bankcard or revolving accounts is too high . [-] [+] Lack of sufficient relevant first mortgage account information Lack of sufficient relevant first mortgage account information . [-] [+] You have too many delinquent or derogatory accounts You have too many delinquent or derogatory accounts . [-] [+] The date that you opened your oldest account is too recent The date that you opened your oldest account is too recent",
+      "Equifax": ""
+    }
+  },
+  "personal_information": {
+    "TransUnion": {
+      "credit_report_date": "04/30/2024",
+      "name": "Muhammad Ahmad Bashir",
+      "also_known_as": "",
+      "former": "",
+      "date_of_birth": "1/29/1961",
+      "current_address(es)": "400 SW SUTTLES DR ATLANTA, GA 30331",
+      "previous_address(es)": "200 S 4TH AV 129 SAINT PETERSBURG, FL 33701; 131 N 41ST AV 5N SAINT PETERSBURG, FL 33703",
+      "employers": "CLICKDATA; THE AUTO STORE GROUP"
+    },
+    "Experian": {
+      "credit_report_date": "04/30/2024",
+      "name": "JOHNNY A CUMMINGS; JONNYA CUMMINGS",
+      "also_known_as": "JOHNNY ALONZO",
+      "former": "",
+      "date_of_birth": "1961",
+      "current_address(es)": "200 4TH AVE S APT 129 SAINT PETERSBURG, FL 33701-4397 08/2023",
+      "previous_address(es)": "400 SUTTLES DR SW ATLANTA, GA 30331-9303 03/2023; 2823 OXFORD DR DECATUR, GA 30034-1051 07/2022",
+      "employers": ""
+    },
+    "Equifax": {
+      "credit_report_date": "04/30/2024",
+      "name": "JOHNNY A CUMMINGS",
+      "also_known_as": "",
+      "former": "",
+      "date_of_birth": "1/29/1961",
+      "current_address(es)": "400 SUTTLES DR SW ATLANTA, GA 30331",
+      "previous_address(es)": "2823 OXFORD DR DECATUR, GA 30034",
+      "employers": ""
+    }
+  },
+  "account_history": {
+    "amex": {
+      "TransUnion": {
+        "account_#": "349993066748****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$65.00",
+        "date_opened": "12/23/2022",
+        "balance": "$2,332.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$2,332.00",
+        "credit_limit": "$2,400.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/22/2024",
+        "comments": "",
+        "date_last_active": "04/22/2024",
+        "date_of_last_payment": ""
+      },
+      "Experian": {
+        "account_#": "349993066748****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$65.00",
+        "date_opened": "12/01/2022",
+        "balance": "$2,332.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$2,332.00",
+        "credit_limit": "$2,400.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/22/2024",
+        "comments": "",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": ""
+      },
+      "   ": {
+        "account_#": "-349993066748****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$65.00",
+        "date_opened": "12/01/2022",
+        "balance": "$2,332.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$0.00",
+        "credit_limit": "$2,400.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/01/2024",
+        "comments": "Credit card Amount in H/C column is credit limit",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": "04/01/2024"
+      },
+      "original_account_name": "AMEX",
+      "two_year_payment_history": [
+        {
+          "month": "apr",
+          "year": "24",
+          "transunion": "",
+          "experian": "ok",
+          "equifax": ""
+        },
+        {
+          "month": "mar",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "feb",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "dec",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "nov",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "oct",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "sep",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "aug",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jul",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jun",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "may",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "apr",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "mar",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "feb",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "dec",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "nov",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "oct",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "sep",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "aug",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jul",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jun",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "may",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        }
+      ]
+    },
+    "amex_1": {
+      "TransUnion": {
+        "account_#": "349993067949****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Authorized User",
+        "account_status": "Open",
+        "monthly_payment": "$298.00",
+        "date_opened": "12/28/2022",
+        "balance": "$8,047.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$8,107.00",
+        "credit_limit": "$13,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/19/2024",
+        "comments": "",
+        "date_last_active": "04/19/2024",
+        "date_of_last_payment": ""
+      },
+      "Experian": {
+        "account_#": "349993067949****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Authorized User",
+        "account_status": "Open",
+        "monthly_payment": "$298.00",
+        "date_opened": "12/01/2022",
+        "balance": "$8,047.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$8,107.00",
+        "credit_limit": "$13,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/19/2024",
+        "comments": "",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": ""
+      },
+      "Equifax": {
+        "account_#": "-349993067949****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Authorized User",
+        "account_status": "Open",
+        "monthly_payment": "$298.00",
+        "date_opened": "12/01/2022",
+        "balance": "$8,047.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$0.00",
+        "credit_limit": "$13,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/01/2024",
+        "comments": "Credit card Amount in H/C column is credit limit",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": "04/01/2024"
+      },
+      "original_account_name": "AMEX",
+      "two_year_payment_history": [
+        {
+          "month": "apr",
+          "year": "24",
+          "transunion": "",
+          "experian": "ok",
+          "equifax": ""
+        },
+        {
+          "month": "mar",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "feb",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "dec",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "nov",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "oct",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "sep",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "aug",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jul",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jun",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "may",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "apr",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "mar",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "feb",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "dec",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "nov",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "oct",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "sep",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "aug",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jul",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jun",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "may",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        }
+      ]
+    },
+    "statecu": {
+      "TransUnion": {
+        "account_#": "404657101997****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$537.00",
+        "date_opened": "11/28/2022",
+        "balance": "$25,596.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$25,596.00",
+        "credit_limit": "$35,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/19/2024",
+        "comments": "",
+        "date_last_active": "04/19/2024",
+        "date_of_last_payment": "02/05/2024"
+      },
+      "Experian": {
+        "account_#": "404657101997****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$537.00",
+        "date_opened": "11/01/2022",
+        "balance": "$25,596.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$25,596.00",
+        "credit_limit": "$35,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/19/2024",
+        "comments": "",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": "02/05/2024"
+      },
+      "Equifax": {
+        "account_#": "40465710****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$537.00",
+        "date_opened": "11/01/2022",
+        "balance": "$25,596.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$0.00",
+        "credit_limit": "$35,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/01/2024",
+        "comments": "Credit card Amount in H/C column is credit limit",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": "04/01/2024"
+      },
+      "original_account_name": "STATECU",
+      "two_year_payment_history": [
+        {
+          "month": "apr",
+          "year": "24",
+          "transunion": "",
+          "experian": "ok",
+          "equifax": ""
+        },
+        {
+          "month": "mar",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "feb",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "dec",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "nov",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "oct",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "sep",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "aug",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jul",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jun",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "may",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "apr",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "mar",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "feb",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "dec",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "nov",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "oct",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "sep",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "aug",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jul",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jun",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "may",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        }
+      ]
+    },
+    "elan_fin_svc": {
+      "TransUnion": {
+        "account_#": "40376600****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$130.00",
+        "date_opened": "06/09/2021",
+        "balance": "$4,022.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$4,237.00",
+        "credit_limit": "$5,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "03/29/2024",
+        "comments": "",
+        "date_last_active": "03/29/2024",
+        "date_of_last_payment": "03/06/2024"
+      },
+      "Experian": {
+        "account_#": "403766007281****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$130.00",
+        "date_opened": "06/01/2021",
+        "balance": "$4,022.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$4,237.00",
+        "credit_limit": "$5,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "03/29/2024",
+        "comments": "",
+        "date_last_active": "03/01/2024",
+        "date_of_last_payment": "03/06/2024"
+      },
+      "Equifax": {
+        "account_#": "766007281****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$130.00",
+        "date_opened": "06/01/2021",
+        "balance": "$4,022.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$0.00",
+        "credit_limit": "$5,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "03/01/2024",
+        "comments": "Credit card Amount in H/C column is credit limit",
+        "date_last_active": "03/01/2024",
+        "date_of_last_payment": "03/01/2024"
+      },
+      "original_account_name": "ELAN FIN SVC",
+      "two_year_payment_history": [
+        {
+          "month": "mar",
+          "year": "24",
+          "transunion": "",
+          "experian": "ok",
+          "equifax": ""
+        },
+        {
+          "month": "feb",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "dec",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "nov",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "oct",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "sep",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "aug",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jul",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jun",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "may",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "apr",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "mar",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "feb",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "dec",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "nov",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "oct",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "sep",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "aug",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jul",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jun",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "may",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "apr",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        }
+      ]
+    },
+    "ithink_fin": {
+      "TransUnion": {
+        "account_#": "700136705L****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$182.00",
+        "date_opened": "05/31/2022",
+        "balance": "$9,071.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$9,232.00",
+        "credit_limit": "$10,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/01/2024",
+        "comments": "",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": "03/05/2024"
+      },
+      "Experian": {
+        "account_#": "700136705L****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$182.00",
+        "date_opened": "05/01/2022",
+        "balance": "$9,071.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$9,233.00",
+        "credit_limit": "$10,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/01/2024",
+        "comments": "",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": "03/05/2024"
+      },
+      "Equifax": {
+        "account_#": "700136705L****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$182.00",
+        "date_opened": "05/01/2022",
+        "balance": "$9,071.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$0.00",
+        "credit_limit": "$10,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/01/2024",
+        "comments": "Credit card Amount in H/C column is credit limit",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": "04/01/2024"
+      },
+      "original_account_name": "ITHINK FIN",
+      "two_year_payment_history": [
+        {
+          "month": "apr",
+          "year": "24",
+          "transunion": "",
+          "experian": "ok",
+          "equifax": ""
+        },
+        {
+          "month": "mar",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "",
+          "equifax": "ok"
+        },
+        {
+          "month": "feb",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "dec",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "nov",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "oct",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "sep",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "aug",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jul",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jun",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "may",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "apr",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "mar",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "",
+          "equifax": "ok"
+        },
+        {
+          "month": "feb",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "dec",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "nov",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "oct",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "sep",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "aug",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jul",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jun",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "may",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        }
+      ]
+    },
+    "discoverbank": {
+      "TransUnion": {
+        "account_#": "60110048****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$174.00",
+        "date_opened": "03/01/2020",
+        "balance": "$5,908.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$6,268.00",
+        "credit_limit": "$7,500.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/04/2024",
+        "comments": "",
+        "date_last_active": "04/04/2024",
+        "date_of_last_payment": "03/06/2024"
+      },
+      "Experian": {
+        "account_#": "60110048****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$174.00",
+        "date_opened": "03/01/2020",
+        "balance": "$5,908.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$6,268.00",
+        "credit_limit": "$7,500.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/04/2024",
+        "comments": "",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": "03/06/2024"
+      },
+      "Equifax": {
+        "account_#": "60110048****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$174.00",
+        "date_opened": "03/01/2020",
+        "balance": "$5,908.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$0.00",
+        "credit_limit": "$7,500.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/01/2024",
+        "comments": "Credit card Amount in H/C column is credit limit",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": "04/01/2024"
+      },
+      "original_account_name": "DISCOVERBANK",
+      "two_year_payment_history": [
+        {
+          "month": "apr",
+          "year": "24",
+          "transunion": "",
+          "experian": "ok",
+          "equifax": ""
+        },
+        {
+          "month": "mar",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "feb",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "dec",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "nov",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "oct",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "sep",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "aug",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jul",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jun",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "may",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "apr",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "mar",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "feb",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "dec",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "nov",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "oct",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "sep",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "aug",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jul",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jun",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "may",
+          "year": "22",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        }
+      ]
+    },
+    "creditonebnk": {
+      "TransUnion": {
+        "account_#": "37936501902****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$64.00",
+        "date_opened": "03/14/2024",
+        "balance": "$1,260.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$1,260.00",
+        "credit_limit": "$2,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/25/2024",
+        "comments": "",
+        "date_last_active": "04/25/2024",
+        "date_of_last_payment": "04/22/2024"
+      },
+      "Experian": {
+        "account_#": "37936501902****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$64.00",
+        "date_opened": "03/01/2024",
+        "balance": "$1,260.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$1,260.00",
+        "credit_limit": "$2,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/25/2024",
+        "comments": "",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": "04/22/2024"
+      },
+      "Equifax": {
+        "account_#": "37936501902****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$64.00",
+        "date_opened": "03/01/2024",
+        "balance": "$1,260.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$0.00",
+        "credit_limit": "$2,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/01/2024",
+        "comments": "Credit card Amount in H/C column is credit limit",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": "04/01/2024"
+      },
+      "original_account_name": "CREDITONEBNK",
+      "two_year_payment_history": [
+        {
+          "month": "apr",
+          "year": "24",
+          "transunion": "",
+          "experian": "ok",
+          "equifax": ""
+        },
+        {
+          "month": "mar",
+          "year": "24",
+          "transunion": "",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "feb",
+          "year": "24",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jan",
+          "year": "24",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "dec",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "nov",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "oct",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "sep",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "aug",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jul",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jun",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "may",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "apr",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "mar",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "feb",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jan",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "dec",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "nov",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "oct",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "sep",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "aug",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jul",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jun",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "may",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        }
+      ]
+    },
+    "usaa_fsb": {
+      "TransUnion": {
+        "account_#": "427082504524****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$15.00",
+        "date_opened": "03/18/2024",
+        "balance": "$322.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$322.00",
+        "credit_limit": "$2,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/16/2024",
+        "comments": "",
+        "date_last_active": "04/16/2024",
+        "date_of_last_payment": ""
+      },
+      "Experian": {
+        "account_#": "4270****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$15.00",
+        "date_opened": "03/01/2024",
+        "balance": "$322.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$322.00",
+        "credit_limit": "$2,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/16/2024",
+        "comments": "",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": ""
+      },
+      "Equifax": {
+        "account_#": "427082504524****",
+        "account_type": "Revolving",
+        "account_type___detail": "Credit Card",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$15.00",
+        "date_opened": "03/01/2024",
+        "balance": "$322.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$0.00",
+        "credit_limit": "$2,000.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "04/01/2024",
+        "comments": "Credit card Amount in H/C column is credit limit",
+        "date_last_active": "04/01/2024",
+        "date_of_last_payment": "04/01/2024"
+      },
+      "original_account_name": "USAA FSB",
+      "two_year_payment_history": [
+        {
+          "month": "apr",
+          "year": "24",
+          "transunion": "",
+          "experian": "ok",
+          "equifax": ""
+        },
+        {
+          "month": "mar",
+          "year": "24",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "feb",
+          "year": "24",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jan",
+          "year": "24",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "dec",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "nov",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "oct",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "sep",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "aug",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jul",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jun",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "may",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "apr",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "mar",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "feb",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jan",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "dec",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "nov",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "oct",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "sep",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "aug",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jul",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jun",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "may",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        }
+      ]
+    },
+    "statecu_1": {
+      "TransUnion": {
+        "account_#": "619886****",
+        "account_type": "Installment",
+        "account_type___detail": "Auto Loan",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$1,311.00",
+        "date_opened": "02/27/2023",
+        "balance": "$68,224.00",
+        "no._of_months_(terms)": "72",
+        "high_credit": "$78,323.00",
+        "credit_limit": "$0.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "03/31/2024",
+        "comments": "",
+        "date_last_active": "03/31/2024",
+        "date_of_last_payment": "03/06/2024"
+      },
+      "Experian": {
+        "account_#": "619886****",
+        "account_type": "Installment",
+        "account_type___detail": "Auto Loan",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$1,311.00",
+        "date_opened": "02/01/2023",
+        "balance": "$68,224.00",
+        "no._of_months_(terms)": "72",
+        "high_credit": "$78,323.00",
+        "credit_limit": "$0.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "03/31/2024",
+        "comments": "",
+        "date_last_active": "03/01/2024",
+        "date_of_last_payment": "03/06/2024"
+      },
+      "Equifax": {
+        "account_#": "619886****",
+        "account_type": "Installment",
+        "account_type___detail": "Auto Loan",
+        "bureau_code": "Individual",
+        "account_status": "Open",
+        "monthly_payment": "$1,311.00",
+        "date_opened": "02/01/2023",
+        "balance": "$68,224.00",
+        "no._of_months_(terms)": "0",
+        "high_credit": "$78,323.00",
+        "credit_limit": "$0.00",
+        "past_due": "$0.00",
+        "payment_status": "Current",
+        "last_reported": "03/01/2024",
+        "comments": "Auto Fixed rate",
+        "date_last_active": "",
+        "date_of_last_payment": ""
+      },
+      "original_account_name": "STATECU",
+      "two_year_payment_history": [
+        {
+          "month": "mar",
+          "year": "24",
+          "transunion": "",
+          "experian": "ok",
+          "equifax": ""
+        },
+        {
+          "month": "feb",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "24",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "dec",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "nov",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "oct",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "sep",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "aug",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jul",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jun",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "may",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "apr",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "mar",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "feb",
+          "year": "23",
+          "transunion": "ok",
+          "experian": "ok",
+          "equifax": "ok"
+        },
+        {
+          "month": "jan",
+          "year": "23",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "dec",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "nov",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "oct",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "sep",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "aug",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jul",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "jun",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "may",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        },
+        {
+          "month": "apr",
+          "year": "22",
+          "transunion": "",
+          "experian": "",
+          "equifax": ""
+        }
+      ]
+    }
+  }
+}

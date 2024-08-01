@@ -1,0 +1,11 @@
+/__pycache__
+/venv
+/app/__pycache__
+/app/others/__pycache__
+/app/tmp_logs
+/app/utils/__pycache__
+/app/utils/aws_utils/__pycache__
+/app/utils/aws_utils/amazon_kendra/__pycache__
+/app/utils/langchain_utils/__pycache__
+/tmp_logs
+.env

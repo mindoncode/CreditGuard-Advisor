@@ -1,0 +1,20 @@
+{
+    "DocumentId": "buy_rehab_rent_refinance_repeat",
+    "Attributes": {
+        "Author": "David M Greene",
+        "CreationDate": "D:20240122002226+00'00'",
+        "Creator": "calibre 3.48.0 [https://calibre-ebook.com]",
+        "Producer": "calibre 3.48.0 [https://calibre-ebook.com]",
+        "Title": "Buy, Rehab, Rent, Refinance, Repeat",
+        "Genre": "Real Estate Investing"
+    },
+    "AccessControlList": [
+        {
+            "Name": "Gurus",
+            "Type": "GROUP",
+            "Access": "ALLOW"
+        }
+    ],
+    "Title": "Buy, Rehab, Rent, Refinance, Repeat",
+    "ContentType": "PDF"
+}
